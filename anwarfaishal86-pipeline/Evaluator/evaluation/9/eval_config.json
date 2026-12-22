@@ -1,0 +1,124 @@
+{
+  "evalConfig": {
+    "modelSpecs": [
+      {
+        "labelKey": "diabetes"
+      }
+    ],
+    "slicingSpecs": [
+      {},
+      {
+        "featureKeys": [
+          "gender"
+        ]
+      },
+      {
+        "featureKeys": [
+          "hypertension"
+        ]
+      }
+    ],
+    "metricsSpecs": [
+      {
+        "metrics": [
+          {
+            "className": "ExampleCount"
+          },
+          {
+            "className": "AUC"
+          },
+          {
+            "className": "Precision"
+          },
+          {
+            "className": "Recall"
+          },
+          {
+            "className": "FalsePositives"
+          },
+          {
+            "className": "TruePositives"
+          },
+          {
+            "className": "FalseNegatives"
+          },
+          {
+            "className": "TrueNegatives"
+          },
+          {
+            "className": "BinaryAccuracy"
+          }
+        ],
+        "modelNames": [
+          ""
+        ],
+        "perSliceThresholds": {
+          "binary_accuracy": {
+            "thresholds": [
+              {
+                "slicingSpecs": [
+                  {},
+                  {
+                    "featureValues": {
+                      "gender": "Female"
+                    }
+                  },
+                  {
+                    "featureValues": {
+                      "gender": "Male"
+                    }
+                  },
+                  {
+                    "featureKeys": [
+                      "hypertension"
+                    ]
+                  }
+                ],
+                "threshold": {
+                  "valueThreshold": {
+                    "lowerBound": 0.85
+                  }
+                }
+              }
+            ]
+          },
+          "auc": {
+            "thresholds": [
+              {
+                "slicingSpecs": [
+                  {},
+                  {
+                    "featureValues": {
+                      "gender": "Female"
+                    }
+                  },
+                  {
+                    "featureValues": {
+                      "gender": "Male"
+                    }
+                  },
+                  {
+                    "featureKeys": [
+                      "hypertension"
+                    ]
+                  }
+                ],
+                "threshold": {
+                  "valueThreshold": {
+                    "lowerBound": 0.9
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "version": "0.46.0",
+  "dataLocation": "<user provided PCollection>",
+  "fileFormat": "<unknown>",
+  "modelLocations": {
+    "": "anwarfaishal86-pipeline/Trainer/model/7/Format-Serving"
+  }
+}

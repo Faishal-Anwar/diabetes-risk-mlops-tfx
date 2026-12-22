@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Submission archives & blank templates
+*.zip
+format-dokumentasi.md
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
